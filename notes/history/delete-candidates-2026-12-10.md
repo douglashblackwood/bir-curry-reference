@@ -7,3 +7,6 @@ Nothing has been deleted. Douglas approves deletions separately. Source: algorit
 - Size: 52 KB; last modified: 28/07/2026
 - Still referred to by: ~/Projects/bir-curry-reference/CLAUDE.md; ~/Projects/claude-skills/context/desks/home-family.md
 - Confidence: low (Douglas decides; check the personal-content safeguard first)
+
+## Actioned 10/12/2026
+- Nothing removed. Low confidence and Douglas decides; check the personal-content safeguard first.
